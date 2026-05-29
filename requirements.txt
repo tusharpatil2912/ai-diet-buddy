@@ -1,0 +1,9 @@
+crewai
+crewai-tools
+streamlit
+python-dotenv
+pandas
+groq
+langchain-groq
+litellm==1.83.14
+fpdf2
