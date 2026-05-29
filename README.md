@@ -119,6 +119,10 @@ Open the local URL shown in terminal (usually `http://localhost:8501`).
 
 ![Download Options](screenshots/4_download_options.png)
 
+### 5. Terminal Logs
+
+![Terminal Logs](screenshots/5_terminal_logs.png)
+
 ## Notes
 
 - This is a decision-support assistant, not a medical diagnosis system.

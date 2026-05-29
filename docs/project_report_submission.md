@@ -350,6 +350,10 @@ flowchart TD
 
 ![Download Options](../screenshots/4_download_options.png)
 
+## 8.5. Terminal Logs
+
+![Terminal Logs](../screenshots/5_terminal_logs.png)
+
 <!-- pagebreak -->
 
 # 9. Validation Scenarios for Demo
